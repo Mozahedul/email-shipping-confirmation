@@ -1,0 +1,22 @@
+{
+  "name": "email-shipping-confirmation",
+  "version": "1.0.0",
+  "description": "Add README.md file",
+  "homepage": "https://github.com/Mozahedul/email-shipping-confirmation#readme",
+  "bugs": {
+    "url": "https://github.com/Mozahedul/email-shipping-confirmation/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Mozahedul/email-shipping-confirmation.git"
+  },
+  "license": "MIT",
+  "author": "Mozahedul Islam",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "mjml index.mjml -o index.html",
+    "watch": "nodemon --ext mjml --exec \"npm run build\""
+  }
+}
